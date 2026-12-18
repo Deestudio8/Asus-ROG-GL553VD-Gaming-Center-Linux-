@@ -1,0 +1,28 @@
+# Python / Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Kernel Module Build & Local Signing Keys (NEVER commit MOK.priv!)
+MOK.der
+MOK.priv
+acpi_call/*.ko
+acpi_call/*.o
+acpi_call/*.mod*
+acpi_call/.*.cmd
+acpi_call/modules.order
+acpi_call/Module.symvers
+acpi_call/.tmp_versions/
+
+# User Runtime Config & Tokens
+config.json
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
