@@ -81,8 +81,8 @@ Communicates directly with the ASUS ITE 8910 / `0B05:1854` keyboard over `/dev/h
 ## Installation on Bazzite / Fedora Linux
 
 ```bash
-git clone <your-repo-url>
-cd "ROG Control Center"
+git clone https://github.com/Deestudio8/Asus-GL553VD-ROG-Control-Center.git
+cd Asus-GL553VD-ROG-Control-Center
 ./install.sh
 ```
 
